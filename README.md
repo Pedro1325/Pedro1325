@@ -30,7 +30,6 @@
 
 Desenvolvedor full stack, graduado e pós-graduado em Engenharia de Software. Construo aplicações completas, do banco de dados à interface, e hoje concentro meus estudos em **colocar IA dentro de produtos reais**: APIs de LLM, automação e visão computacional.
 
-Gosto de projetos que **resolvem problema de alguém de verdade**, não só demos.
 
 ---
 
