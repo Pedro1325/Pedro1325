@@ -1,57 +1,72 @@
 <div align="center">
-  <img src="https://i.pinimg.com/originals/fc/21/16/fc2116fb21de12a62d4b36c31bbb1e6f.gif" alt="Logo do desenvolvedor" width="220"/>
+
+```
+██████╗ ███████╗██████╗ ██████╗  ██████╗  ██████╗ █████╗
+██╔══██╗██╔════╝██╔══██╗██╔══██╗██╔═══██╗██╔════╝██╔══██╗
+██████╔╝█████╗  ██║  ██║██████╔╝██║   ██║██║     ███████║
+██╔═══╝ ██╔══╝  ██║  ██║██╔══██╗██║   ██║██║     ██╔══██║
+██║     ███████╗██████╔╝██║  ██║╚██████╔╝╚██████╗██║  ██║
+╚═╝     ╚══════╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝  ╚═════╝╚═╝  ╚═╝
+```
+
+### Full Stack Developer · AI Engineering · Engenharia de Software
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro_Henrique-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/pedro-henrique-silva10/)
+[![GitHub](https://img.shields.io/badge/GitHub-Pedro1325-181717?style=flat-square&logo=github)](https://github.com/Pedro1325)
+
 </div>
 
-<h1 align="center">Olá, eu sou o Pedro Henrique</h1>
+---
 
-<p align="center">
-  Desenvolvedor <b>Front-end</b> apaixonado por criar interfaces modernas, interativas e responsivas. 
-</p>
+## $ whoami
 
-<h2 align="center">Conecte-se Comigo</h2>
+```bash
+> Nome       : Pedro Henrique
+> Cargo      : Full Stack Developer @ Açovisa
+> Foco       : Aplicações web · Integração com LLMs · Visão computacional
+> Local      : Brasil
+> Status     : [ OPEN TO WORK ] — Full Stack · Vagas de IA
+```
+
+Desenvolvedor full stack, graduado e pós-graduado em Engenharia de Software. Construo aplicações completas, do banco de dados à interface, e hoje concentro meus estudos em **colocar IA dentro de produtos reais**: APIs de LLM, automação e visão computacional.
+
+Gosto de projetos que **resolvem problema de alguém de verdade**, não só demos.
+
+---
+
+## Projetos
+
+| Projeto | O que faz | Stack | Link |
+|---------|-----------|-------|------|
+| [Portfólio Fotografia](https://github.com/Pedro1325/portfolio-fotografia) | Site para cliente real com painel admin, login e upload de fotos | Next.js · TypeScript · Prisma · PostgreSQL · NextAuth · Docker | [online](https://portfolio-fotografia-alpha.vercel.app) |
+| [re-thumb](https://github.com/Pedro1325/re-thumb) | Gera thumbnails para YouTube a partir do contexto real do vídeo | Python · OpenCV · Gemini API · React · TypeScript | — |
+| [ClearQuery](https://github.com/Pedro1325/clear_query) | Limpa e formata queries SQL de sistemas legados, sem salvar nada | React · Vite · TypeScript | [online](https://clearquery.vercel.app) |
+
+---
+
+## Stack
+
+```
+[ Front-end ]      React · Next.js · Angular · TypeScript · Tailwind
+[ Back-end ]       Node.js · C# / .NET · Python · PHP
+[ Dados ]          PostgreSQL · MySQL · Prisma
+[ IA ]             APIs de LLM · Gemini · OpenCV · Prompt Engineering
+[ Infra ]          Docker · Vercel · Git
+```
+
+---
+
+## Formação
+
+![Graduação](https://img.shields.io/badge/Graduação-Engenharia_de_Software-black?style=flat-square)
+![Pós](https://img.shields.io/badge/Pós--Graduação-Engenharia_de_Software-black?style=flat-square)
+
+---
 
 <div align="center">
 
-<a href="https://www.instagram.com/6xphzin/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>&nbsp;
-<a href="https://www.linkedin.com/in/pedro-henrique-6101a034a/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>&nbsp;
+*"Código é barato. Entender o código, não."*
+
+![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Pedro1325.Pedro1325&style=flat-square&color=black)
 
 </div>
-
-<br>
-
-<div align="center">
-
-<h2 align="center">🛠️ Linguagens e Ferramentas</h2>
-
-<details open>
-<summary><b> Frontend</b></summary>
-<br>
-
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/Javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)&nbsp;
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)&nbsp;
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)&nbsp;
-
-</details>
-
-<details open>
-<summary><b>Backend / Linguagens</b></summary>
-<br>
-
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&nbsp;
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)&nbsp;
-
-</details>
-
-<details open>
-<summary><b>Software and Tools</b></summary>
-<br>
-
-
-<br>
-
-
